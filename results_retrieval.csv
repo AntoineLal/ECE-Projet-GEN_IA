@@ -1,0 +1,17 @@
+variant,k,recall,n_cases
+bm25,1,0.417,30
+bm25,3,0.633,30
+bm25,5,0.667,30
+bm25,10,0.733,30
+dense,1,0.467,30
+dense,3,0.683,30
+dense,5,0.717,30
+dense,10,0.783,30
+hybrid,1,0.583,30
+hybrid,3,0.733,30
+hybrid,5,0.783,30
+hybrid,10,0.833,30
+hybrid+rerank,1,0.567,30
+hybrid+rerank,3,0.833,30
+hybrid+rerank,5,0.867,30
+hybrid+rerank,10,0.883,30
