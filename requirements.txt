@@ -1,0 +1,10 @@
+# Python 3.13 recommandé (voir README)
+# PyTorch CPU d'abord, pour éviter la version CUDA (plusieurs Go) :
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+openai>=1.50
+python-dotenv>=1.0
+requests>=2.31
+numpy>=1.26
+sentence-transformers>=3.0
+pandas>=2.2
+streamlit>=1.38
