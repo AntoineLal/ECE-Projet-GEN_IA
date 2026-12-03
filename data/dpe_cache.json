@@ -1,0 +1,54 @@
+{
+ "2693E3039146A": {
+  "numero_dpe": "2693E3039146A",
+  "classe_energie": "F",
+  "classe_climat": "F",
+  "date_etablissement": "2026-12-02",
+  "fin_validite": "2036-12-01",
+  "type_batiment": "maison",
+  "surface_m2": 70.5,
+  "consommation_kwh_ep_m2_an": 406,
+  "commune": "Drancy",
+  "code_postal": "93700",
+  "source": "ADEME, base DPE Logements existants (Licence Ouverte 2.0)"
+ },
+ "2667E3035911P": {
+  "numero_dpe": "2667E3035911P",
+  "classe_energie": "G",
+  "classe_climat": "E",
+  "date_etablissement": "2026-12-01",
+  "fin_validite": "2036-11-30",
+  "type_batiment": "maison",
+  "surface_m2": 126.3,
+  "consommation_kwh_ep_m2_an": 480,
+  "commune": "Reichshoffen",
+  "code_postal": "67110",
+  "source": "ADEME, base DPE Logements existants (Licence Ouverte 2.0)"
+ },
+ "2695E3039120C": {
+  "numero_dpe": "2695E3039120C",
+  "classe_energie": "E",
+  "classe_climat": "E",
+  "date_etablissement": "2026-12-02",
+  "fin_validite": "2036-12-01",
+  "type_batiment": "maison",
+  "surface_m2": 80,
+  "consommation_kwh_ep_m2_an": 296,
+  "commune": "Franconville",
+  "code_postal": "95130",
+  "source": "ADEME, base DPE Logements existants (Licence Ouverte 2.0)"
+ },
+ "2612E3039181G": {
+  "numero_dpe": "2612E3039181G",
+  "classe_energie": "C",
+  "classe_climat": "A",
+  "date_etablissement": "2026-12-02",
+  "fin_validite": "2036-12-01",
+  "type_batiment": "maison",
+  "surface_m2": 140.6,
+  "consommation_kwh_ep_m2_an": 123,
+  "commune": "Prades-Salars",
+  "code_postal": "12290",
+  "source": "ADEME, base DPE Logements existants (Licence Ouverte 2.0)"
+ }
+}
