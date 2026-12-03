@@ -1,0 +1,24 @@
+# Secrets : la clé API reste en local, jamais dans Git
+.env
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Caches et index générés (reconstruits par les scripts)
+.cache/
+data/index/
+*.faiss
+
+# Sujet du projet (document de l'enseignant, non redistribué)
+Projet_IA_Generative_DATAIA_app.pdf
+
+# Systèmes
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
