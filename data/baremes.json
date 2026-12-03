@@ -1,0 +1,23 @@
+{
+  "source": "Service-Public.gouv.fr, fiche F35083 « MaPrimeRénov' (MPR) », mise à jour du 2026-09-01 (Licence Ouverte 2.0)",
+  "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35083",
+  "note": "Plafonds de revenu fiscal de référence (RFR N-1). Les tableaux du parcours par geste et de la rénovation d'ampleur sont identiques.",
+  "categories": [
+    {"code": "bleu", "nom": "ressources très modestes (MaPrimeRénov' Bleu)"},
+    {"code": "jaune", "nom": "ressources modestes (MaPrimeRénov' Jaune)"},
+    {"code": "violet", "nom": "ressources intermédiaires (MaPrimeRénov' Violet)"},
+    {"code": "rose", "nom": "ressources supérieures (MaPrimeRénov' Rose)"}
+  ],
+  "plafonds": {
+    "hors_ile_de_france": {
+      "par_taille": {"1": [17363, 22259, 31185], "2": [25393, 32553, 45842], "3": [30540, 39148, 55196],
+                     "4": [35676, 45735, 64550], "5": [40835, 52348, 73907]},
+      "par_personne_supplementaire": [5151, 6598, 9357]
+    },
+    "ile_de_france": {
+      "par_taille": {"1": [24031, 29253, 40851], "2": [35270, 42933, 60051], "3": [42357, 51564, 71846],
+                     "4": [49455, 60208, 84562], "5": [56580, 68877, 96817]},
+      "par_personne_supplementaire": [7116, 8663, 12257]
+    }
+  }
+}
