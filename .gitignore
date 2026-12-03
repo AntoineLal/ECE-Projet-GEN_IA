@@ -9,9 +9,11 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 
-# Caches et index générés (reconstruits par les scripts)
+# Caches, index et données brutes (reconstruits par les scripts)
 .cache/
 data/index/
+data/raw/
+data/rdv_simules.json
 *.faiss
 
 # Sujet du projet (document de l'enseignant, non redistribué)
